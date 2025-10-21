@@ -39,7 +39,8 @@ class Tmpl(LeafExpr):
             placeholder: The name to use for this template variable. Must start with "TMPL_" and
             only consist of uppercase alphanumeric characters and underscores.
         """
-        return cls(Op.byte, TealType.bytes, placeholder)
+        """TODO: Implement this function"""
+        pass
 
     @classmethod
     def Addr(cls, placeholder: str):

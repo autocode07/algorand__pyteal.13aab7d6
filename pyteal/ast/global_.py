@@ -30,7 +30,8 @@ class Global(LeafExpr):
         self.field = field
 
     def __teal__(self):
-        return [TealOp(Op.global_, self.field.arg_name)]
+        """TODO: Implement this function"""
+        return TealOp(Op.global_, self.field.arg_name)
          
     def __str__(self):
         return "(Global {})".format(self.field.arg_name)
